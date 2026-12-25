@@ -1,8 +1,17 @@
-import type { PathKey, PathPageData, Project } from "./types";
+import type { PathKey, PathPageData, Project, Achievement } from "./types";
 import { waterQualityEtl } from "./projects/data/water-quality-etl";
+import { brandMyRv } from "./projects/software/brand-my-rv";
 
 const PLACEHOLDER_THUMBNAIL = "/images/portfolio/placeholder.svg";
 const PLACEHOLDER_GALLERY = " /images/portfolio/placeholder-gallery.svg";
+
+function achievements(pathLabel: string): Achievement {
+  return {
+    title: { en: "Linear Algebra", pt: "Álgebra Linear" },
+    issuer: "Harvard Summer School",
+    date: "Harvard University 2026-08",
+  };
+}
 
 function sampleProject(pathLabel: string): Project {
   return {
@@ -35,11 +44,7 @@ export const paths: Record<PathKey, PathPageData> = {
     key: "data",
     label: { en: "Data", pt: "Dados" },
     achievements: [
-      {
-        title: { en: "Linear Algebra", pt: "Álgebra Linear" },
-        issuer: "Harvard Summer School",
-        date: "Harvard University 2026-08",
-      },
+      achievements("Data")
     ],
     projects: [waterQualityEtl, sampleProject("Data")],
   },
@@ -47,23 +52,15 @@ export const paths: Record<PathKey, PathPageData> = {
     key: "software",
     label: { en: "Software", pt: "Software" },
     achievements: [
-      {
-        title: { en: "[Sample certification — replace me]", pt: "[Certificação de exemplo — substituir]" },
-        issuer: "Issuer",
-        date: "2026-01",
-      },
+      achievements("Software")
     ],
-    projects: [sampleProject("Software")],
+    projects: [brandMyRv, sampleProject("Software")],
   },
   "ai-ml": {
     key: "ai-ml",
     label: { en: "AI / ML", pt: "IA / ML" },
     achievements: [
-      {
-        title: { en: "[Sample certification — replace me]", pt: "[Certificação de exemplo — substituir]" },
-        issuer: "Issuer",
-        date: "2026-01",
-      },
+      achievements("AI/ML")
     ],
     projects: [sampleProject("AI/ML")],
   },
