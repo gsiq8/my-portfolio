@@ -54,7 +54,7 @@ export const paths: Record<PathKey, PathPageData> = {
     achievements: [
       achievements("Software")
     ],
-    projects: [brandMyRv, sampleProject("Software")],
+    projects: [brandMyRv],
   },
   "ai-ml": {
     key: "ai-ml",
