@@ -12,7 +12,7 @@ export const brandMyRv: Project = {
   },
   thumbnail: "/images/portfolio/software/brand-my-rv.png",
   gallery: "/images/portfolio/software/brand-my-rv-gallery.png",
-  date: "2026-12-15",
+  date: "2026-11-07",
   tags: ["Next.js", "React", "TypeScript", "Three.js", "Blender", "Supabase", "PostgreSQL", "Stripe", "Tailwind CSS", "Vercel"],
   links: [{ label: "Website", href: "https://brand-my-rv.vercel.app" }, { label: "GitHub", href: "https://github.com/gsiq8/brand-my-rv" }],
   body: [
